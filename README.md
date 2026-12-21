@@ -1,4 +1,4 @@
-# PhishNet (PutraPhish)
+# PhishNet
 
 A phishing detection web app. Paste a URL, upload a QR code image, or paste the text of an email, and PhishNet uses a machine learning model to say whether it looks like phishing. It also has a threat intelligence dashboard that shows live data from the OpenPhish feed and recent cybercrime news.
 
@@ -43,7 +43,7 @@ Built with React and Tailwind CSS on the frontend, and Python (FastAPI) with sci
 ## Project structure
 
 ```
-PutraPhish/
+PhishNet/
 ├── src/                      # React frontend
 │   ├── App.js                # Routes: /, /scan, /how-it-works, /history
 │   └── components/           # Dashboard, ScanPage, ScanHistory, ThreatStats, ...
@@ -70,8 +70,8 @@ PutraPhish/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/aidilqayyim/PutraPhish.git
-cd PutraPhish
+git clone https://github.com/aidilqayyim/PhishNet.git
+cd PhishNet
 ```
 
 ### 2. Install dependencies
