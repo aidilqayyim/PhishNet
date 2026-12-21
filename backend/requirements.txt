@@ -5,10 +5,11 @@ numpy
 opencv-python
 python-multipart
 joblib
-scikit-learn
+scikit-learn==1.7.2
 supabase
 pandas
 requests
 beautifulsoup4
 lxml
 python-dotenv
+sqlalchemy
